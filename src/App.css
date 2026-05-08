@@ -1,38 +1,117 @@
-.App {
-  text-align: center;
+/* адаптация */
+
+
+/* Телефон */
+.todoList__li-text {
+  max-width: 90%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+@media (max-width: 320px) {
+  .todoList__right-text {
+    display: none;
+  }
+  .todoList__li-text .todoList__li-input {
+    max-width: 500px;
+    font-size: 12px;
+  }
+  .todoList__li-input {
+    font-size: 12px;
+  }
+  .addTodo__in {
+    width: 100%;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+@media (min-width: 320px) {
+  .container {
+    max-width: 100%;
+  }
+
+
+
+  .todoList__right-text {
+    display: none;
+  }
+
+  .todoList__li-text .todoList__li-input {
+    max-width: 50%;
+    font-size: 12px;
+  }
+
+  .addTodo__in {
+    width: 100%;
+  }
 }
 
-.App-link {
-  color: #61dafb;
+@media (max-width: 480px) {
+  .todoList__x-delete {
+    display: none;
+  }
+  .todoList__li-text {
+    font-size: 14px;
+  }
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* Планшет */
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .addTodo__in {
+    width: 80%;
   }
+
+  .todoList__right-text {
+    display: block;
+  }
+
+  .todoList__li-text  {
+    max-width: 40%;
+    font-size: 16px;
+  }
+  .todoList__li-input {
+    font-size: 16px;
+  }
+}
+
+/* Ноутбук */
+@media (min-width: 1024px) {
+  .container {
+    max-width: 960px;
+  }
+
+  .todoList__right-text {
+    display: block;
+  }
+
+  .todoList__li-text .todoList__li-input {
+    max-width: 95%;
+    font-size: 16px;
+  }
+
+  .addTodo__in {
+    width: 60%;
+  }
+  .todoList__li-text {
+    font-size: 16px;
+  }
+}
+
+/* Комп */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+
+  .todoList__right-text {
+    display: block;
+  }
+  .todoList__li-text {
+    font-size: 16px;
+  }
+
 }

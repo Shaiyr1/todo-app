@@ -1,25 +1,34 @@
-import logo from './logo.svg';
+import React, { useEffect, useState } from 'react';
+import AddTodo from './components/AddTodo/AddTodo';
 import './App.css';
 
 function App() {
+  const [todoName, setTodoName] = useState("");
+  const [todoArr, setTodoArr] = useState(() => {
+    const saved = localStorage.getItem("todos");
+    return saved ? JSON.parse(saved) : [];
+  });
+  const [filter, setFilter] = useState("all");
+  const [editText, setEditText] = useState("");
+  const [editId, setEditId] = useState(null);
+
+  
+  useEffect(() => {
+    localStorage.setItem("todos", JSON.stringify(todoArr));
+  }, [todoArr]);
+
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <>
+      <AddTodo 
+        todoName={todoName} setTodoName={setTodoName} 
+        todoArr={todoArr} setTodoArr={setTodoArr} 
+        filter={filter} setFilter={setFilter}
+        editId={editId} setEditId={setEditId}
+        editText={editText} setEditText={setEditText}
+      />
+    </>
+  )
 }
 
 export default App;

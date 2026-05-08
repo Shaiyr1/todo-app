@@ -1,0 +1,40 @@
+.filterTodo {
+    width: 100%;
+
+    &__btn {
+        padding: 5px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        transition: 0.4s;
+
+        &-all {
+            background-color: rgb(165, 255, 251);
+            &:hover {
+                background-color: rgb(0, 132, 125);
+                color: white;
+            }
+        }
+        &-active {
+            background-color: #DBE2EF;
+            color: rgb(0, 0, 0);
+            &:hover {
+                background-color: #9abdff;
+            }
+        }
+        &-complete {
+            background-color: yellowgreen;
+            color: aliceblue;
+            &:hover {
+                background-color: rgb(98, 147, 0);
+            }
+        }
+    }
+
+}
+.filterTodo__buttons {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}

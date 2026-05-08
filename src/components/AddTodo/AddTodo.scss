@@ -1,0 +1,39 @@
+.container {
+    width: 90%;
+    margin: 50px auto;
+    padding: 10px;
+    border-radius: 20px;
+    background: #F9F7F7;
+    box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.25);
+  }
+  .addTodo__wrapper {
+    width: 89%;
+    margin: 0 auto;
+    border-bottom: 1px solid rgba(88, 88, 88, 0.5);
+  }
+  .addTodo__in {
+    width: 50%;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+  }
+  
+  .addTodo__in_input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px 0 0 5px;
+    border: 1px solid rgba(177, 177, 177, 0.40);
+    background: var(--soft, #DBE2EF); 
+    outline: none;
+  }
+  
+  
+  .addTodo__in_btn {
+    padding-top: 3px;
+    border: none;
+    border-radius: 0px 5px 5px 0px;
+    background: var(--secondary, #AAA);
+    cursor: pointer;
+  }

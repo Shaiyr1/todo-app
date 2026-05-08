@@ -1,0 +1,94 @@
+
+.todoList__ul {
+    list-style-type: none;
+    padding: 20px 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .todoList__ul-text {
+    text-align: center;
+  }
+  .todoList__li {
+    padding: 10px 0 10px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    background: #DBE2EF;
+
+    &-input {
+      border-radius: 4px;
+      border: none;
+      width: auto;
+    }
+
+    &-block {
+      margin-left: auto;
+      padding-right: 10px;
+    }
+    &-btn {
+      padding: 5px;
+      border-radius: 5px;
+      color: rgb(0, 0, 0);
+      background-color: rgb(255, 255, 255);
+      border: none;
+      cursor: pointer;
+      transition: 0.5s;
+      display: flex;
+      align-items: center;
+
+      &:hover {
+        background-color: #AAA;
+      }
+    }
+    &-img {
+      width: 17px;
+      height: 17px;
+    }
+  
+  }
+  .todoList__btns {
+    margin-right: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  
+  .todoList__right {
+    padding: 5px;
+    border-radius: 5px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: none;
+    cursor: pointer;
+    transition: 0.5s;
+    display: flex;
+    align-items: center;
+  }
+  .todoList__right:hover {
+    background-color: #AAA;
+  }
+  .todoList__x {
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+    background-color: red;
+    border: none;
+    cursor: pointer;
+    transition: 0.4s;
+  }
+  .todoList__x:hover {
+    background-color: rgb(165, 0, 0);
+  }
+  
+  .todoList__right_active {
+    background-color: yellowgreen;
+    color: white;
+  }
+  
+  .active {
+    background-color: yellowgreen;
+    color: white;
+  }
+  
